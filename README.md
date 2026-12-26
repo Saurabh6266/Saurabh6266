@@ -2,7 +2,7 @@
 
 <p align="center">
   Applied ML researcher · Computer vision, explainable ML and LLM reliability<br>
-  B.Tech, Mineral & Metallurgical Engineering (Minor in Mathematics and Computing) · IIT (ISM) Dhanbad · 2024–2028
+  B.Tech, Minerals & Metallurgical Engineering · IIT (ISM) Dhanbad · 2024–2028
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ## About me
 
-I'm an undergraduate student in Mineral & Metallurgical Engineering at IIT (ISM) Dhanbad who came to machine learning through metallurgy. I wanted models that could be checked against the physics of the process they describe, so I started building them: a vision model for scrap grading, a viscosity predictor for blast furnace slag, and benchmarks that test whether language models respect physical constraints.
+I'm an undergraduate student in Minerals & Metallurgical Engineering at IIT (ISM) Dhanbad who came to machine learning through metallurgy. I wanted models that could be checked against the physics of the process they describe, so I started building them: a vision model for scrap grading, a viscosity predictor for blast furnace slag, and benchmarks that test whether language models respect physical constraints.
 
 I am self-taught in ML, and the work below is where I learned it. I try to state each project's limits next to its results.
 
